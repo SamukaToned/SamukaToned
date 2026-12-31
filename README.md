@@ -15,7 +15,6 @@ I study Software Engineering at [UnB](https://www.unb.br), in Brasília, Brazil.
 - 🐍 Backend with **Python**, **FastAPI** and **PostgreSQL**
 - ⚛️ Frontend with **TypeScript** and **React**
 - 📚 Documentation that other developers can follow
-- 🗄️ Right now: versioning Followw's database with **Alembic** ([in review](https://github.com/unb-mds/2026-2-Followw/pull/309))
 
 ### 🛠️ Tech stack
 
