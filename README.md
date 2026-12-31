@@ -1,33 +1,34 @@
-I'm Samuel, a Software Engineering student at the University of Brasília (UnB), in Brazil. I build web apps, from the database to the screen.
+<h1 align="center">Hi 👋, I'm Samuel</h1>
+<h3 align="center">Software Engineering student at the University of Brasília, building web apps from the database to the screen</h3>
 
-## Followw
+<p align="center">
+  <a href="https://www.linkedin.com/in/samuel-balbino-2884b4407/"><img src="https://img.shields.io/badge/LinkedIn-Samuel_Balbino-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://followw.app"><img src="https://img.shields.io/badge/Followw-followw.app-2f9e78?style=for-the-badge" alt="Followw"></a>
+</p>
 
-<a href="https://followw.app"><img src="images/followw.png" alt="Three Followw screens: today's classes, the student profile and the cafeteria menu"></a>
+---
 
-Followw is an open-source app that makes the university's academic system easier to use. Classes, grades, attendance and the cafeteria menu are all in one place, on the phone. I build it with a team of UnB students.
+### 🎓 About me
 
-Some of what I worked on:
+I study Software Engineering at [UnB](https://www.unb.br), in Brasília, Brazil. Most of my time goes to **[Followw](https://followw.app)**, an open-source app that a team of students builds for the university.
 
-- Exporting your own data, with clearer information about privacy
-- Course equivalences that depend on each degree's curriculum
-- The page where developers register apps that use our API
-- The documentation site
-- Database migrations with Alembic ([in review](https://github.com/unb-mds/2026-2-Followw/pull/309))
+- 🐍 Backend with **Python**, **FastAPI** and **PostgreSQL**
+- ⚛️ Frontend with **TypeScript** and **React**
+- 📚 Documentation that other developers can follow
+- 🗄️ Right now: versioning Followw's database with **Alembic** ([in review](https://github.com/unb-mds/2026-2-Followw/pull/309))
 
-TypeScript, React, Python, FastAPI, PostgreSQL and Docker.
+### 🛠️ Tech stack
 
-[Open the app](https://followw.app) · [Code](https://github.com/unb-mds/2026-2-Followw) · [Docs](https://docs.followw.app)
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,python,java,react,tailwind,fastapi,postgres,docker,git" alt="TypeScript, JavaScript, Python, Java, React, Tailwind CSS, FastAPI, PostgreSQL, Docker and Git">
+</p>
 
-## CarRENT
+### 📦 Projects
 
-<a href="https://github.com/SamukaToned/epf-2025.2"><img src="images/carrent.png" alt="CarRENT page with the cars available to rent"></a>
+<a href="https://followw.app"><img src="images/followw.png" alt="Three Followw screens: today's classes, the student profile and the cafeteria menu" width="600"></a>
 
-A car rental system for our Object-Oriented Programming course, made in a team of three. I did a good part of the work. Clients look for a car and ask to rent it. Owners manage their cars and accept or reject each request.
+**[Followw](https://followw.app)**: UnB's academic system, made easier to use. Classes, grades, attendance and the cafeteria menu in one place, on the phone. I worked on the personal data export, course equivalences, the page where developers register their apps and the [documentation site](https://docs.followw.app). [See the code](https://github.com/unb-mds/2026-2-Followw).
 
-It is written in Python with Bottle, follows the MVC pattern and keeps its data in JSON files.
+<a href="https://github.com/SamukaToned/epf-2025.2"><img src="images/carrent.png" alt="CarRENT page with the cars available to rent" width="600"></a>
 
-[Code](https://github.com/SamukaToned/epf-2025.2)
-
-## Get in touch
-
-[LinkedIn](https://www.linkedin.com/in/samuel-balbino-2884b4407/)
+**[CarRENT](https://github.com/SamukaToned/epf-2025.2)**: a car rental system for our Object-Oriented Programming course, made in a team of three. I did a good part of the work. Clients ask to rent a car, and owners manage their cars and answer each request. Built with Python and Bottle, following MVC.
