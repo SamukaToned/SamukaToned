@@ -1,9 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/header-dark.svg">
-  <img src="images/header-light.svg" alt="Samuka, written as a week of classes on a timetable">
-</picture>
-
-I'm Samuka, a Software Engineering student at the University of Brasília (UnB), in Brazil. I build web apps, from the database to the screen.
+I'm Samuel, a Software Engineering student at the University of Brasília (UnB), in Brazil. I build web apps, from the database to the screen.
 
 ## Followw
 
