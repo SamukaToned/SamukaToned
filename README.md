@@ -10,7 +10,13 @@
 
 ### 🎓 About me
 
-I study Software Engineering at [UnB](https://www.unb.br), in Brasília, Brazil. Most of my time goes to **[Followw](https://followw.app)**, an open-source app that a team of students builds for the university.
+I'm a Software Engineering student at UnB, in Brasília, Brazil, focused on web and mobile development. Most of my time goes to **[Followw](https://followw.app)**, an open-source app built by a team of students for the university.
+
+- 🐍 Backend & APIs with **Python**, **FastAPI**, **REST**, **OAuth 2.0** and **PostgreSQL**
+- ⚛️ Web & mobile interfaces with **TypeScript**, **React** and **React Native**
+- ☕ Foundations in **Java**, **C**, **SQL** and object-oriented design
+- 📚 Technical documentation and API contracts that other developers can follow (**OpenAPI / Scalar**, **Mintlify**)
+- 🌱 Deepening my skills in **APIs**, **databases** and **Next.js**
 
 ### 🛠️ Tech stack
 
